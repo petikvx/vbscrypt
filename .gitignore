@@ -1,0 +1,5 @@
+*.obj
+*.res
+*.map
+*.lst
+vbscrypt.exe
